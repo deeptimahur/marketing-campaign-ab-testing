@@ -1,0 +1,10 @@
+segment,channel,assigned,conversion_rate,revenue_per_user
+Mens E-Mail,Multichannel,2577,0.017074,1.824870
+Mens E-Mail,Phone,9240,0.010823,1.208527
+Mens E-Mail,Web,9490,0.012961,1.521835
+No E-Mail,Multichannel,2606,0.006907,0.615741
+No E-Mail,Phone,9327,0.005361,0.644453
+No E-Mail,Web,9373,0.005761,0.671386
+Womens E-Mail,Multichannel,2579,0.013959,1.773276
+Womens E-Mail,Phone,9454,0.007087,0.876926
+Womens E-Mail,Web,9354,0.009194,1.087703

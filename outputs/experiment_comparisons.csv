@@ -1,0 +1,3 @@
+treatment,conversion_lift_pp,relative_conversion_lift_pct,p_raw,p_bonferroni,lift_ci_low_pp,lift_ci_high_pp,incremental_revenue_per_user,revenue_ci_low,revenue_ci_high,scenario_net_margin_per_user,scenario_break_even_email_cost,decision
+Mens E-Mail,0.68050065,118.84218763,0.00000000,0.00000000,0.47410082,0.88690049,0.76982716,0.44425775,1.09539656,0.25793086,0.30793086,candidate for rollout
+Womens E-Mail,0.31110575,54.33130437,0.00015711,0.00031421,0.12671500,0.49549650,0.42441222,0.13227281,0.71655162,0.11976489,0.16976489,candidate for rollout
